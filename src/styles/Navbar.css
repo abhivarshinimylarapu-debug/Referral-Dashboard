@@ -1,0 +1,48 @@
+.navbar{
+    height:64px;
+    background:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    border-bottom:1px solid #e7e8ee;
+}
+
+.logo{
+    color:#5b5ce9;
+    font-size:18px;
+    font-weight:700;
+    margin:0;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.trial-btn{
+    background:#5b5ce9;
+    color:#ffffff;
+    border:none;
+    padding:8px 18px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.logout-btn{
+    background:#ffffff;
+    color:#ef4444;
+    border:1px solid #ef4444;
+    padding:8px 18px;
+    border-radius:12px;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.logout-btn:hover{
+    background:#fef2f2;
+}

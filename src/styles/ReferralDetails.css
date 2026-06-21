@@ -1,0 +1,122 @@
+.details-page {
+    background: #f5f7fb;
+    min-height: 100vh;
+}
+
+.details-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 0 70px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 28px;
+    text-decoration: none;
+    color: #6366f1;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.details-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.details-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 34px;
+}
+
+.details-card {
+    width: 610px;
+    max-width: 100%;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 34px 42px 40px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.details-header h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.service-badge {
+    background: #eef2ff;
+    color: #6366f1;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.detail-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    column-gap: 120px;
+    align-items: center;
+    padding: 22px 0;
+    border-top: 1px solid #ececec;
+}
+
+.detail-label {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.detail-value {
+    color: #111827;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: left;
+}
+
+@media screen and (max-width: 768px) {
+
+    .details-container {
+        width: 92%;
+        padding: 24px 0 40px;
+    }
+
+    .details-card {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .details-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .detail-row {
+        grid-template-columns: 1fr;
+        row-gap: 8px;
+    }
+
+    .detail-value {
+        text-align: left;
+    }
+
+}

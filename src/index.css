@@ -1,0 +1,34 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:
+  "Inter",
+  sans-serif;
+
+  background:#f8fafc;
+
+  color:#0f172a;
+}
+
+button{
+  cursor:pointer;
+  border:none;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+input,
+select{
+  outline:none;
+}
+
+table{
+  border-collapse:collapse;
+}
