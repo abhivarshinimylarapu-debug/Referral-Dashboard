@@ -1,14 +1,14 @@
-# 📋 Task Manager
+# 📊 Referral Dashboard
 
-A responsive task management web application built with React.js and JavaScript.
+An interactive and responsive dashboard application for managing and viewing referral-related information.
 
 ## ✨ Features
 
-- Add and manage tasks
-- Organize tasks through an interactive interface
-- Responsive design
-- Clean and user-friendly UI
-- Task management functionality
+- Interactive dashboard interface
+- Referral information management
+- Clean and responsive UI
+- Organized data presentation
+- User-friendly navigation
 
 ## 🛠️ Tech Stack
 
@@ -21,19 +21,19 @@ A responsive task management web application built with React.js and JavaScript.
 
 Use these credentials to explore the application:
 
-**Email:** `sara@example.com`  
-**Password:** `user123`
+**Email:** `admin@example.com`  
+**Password:** `admin123`
 
 ## 🌐 Live Demo
 
-[Open Task Manager](https://task-manager-8ppm9f9de-mylarapu-abhivarshini-s-projects.vercel.app)
+[Open Referral Dashboard](https://referral-dashboard-e0o8ucvy6-mylarapu-abhivarshini-s-projects.vercel.app)
 
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/abhivarshinimylarapu-debug/Task---Manager.git
+git clone https://github.com/abhivarshinimylarapu-debug/Referral-Dashboard.git
 ```
 
 ### 2. Install dependencies
