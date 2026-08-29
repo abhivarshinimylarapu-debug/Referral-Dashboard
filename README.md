@@ -30,7 +30,28 @@ Use these credentials to explore the application:
 
 ## 🚀 Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/abhivarshinimylarapu-debug/Task---Manager.git
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at the local URL shown in your terminal.
+
+## 👩‍💻 Author
+
+**Abhivarshini Mylarapu**
+
+[GitHub](https://github.com/abhivarshinimylarapu-debug) • [LinkedIn](https://www.linkedin.com/in/abhi-varshini-248a56292)
